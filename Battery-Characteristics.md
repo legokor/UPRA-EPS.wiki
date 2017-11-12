@@ -1,9 +1,9 @@
 # Battery Characteristics
 ## Single AA Dry-Cell
-## 4xAA Dry-Cell
-## 3xAA Dry-Cell
+## 4xAA Dry-Cells
+## 3xAA Dry-Cells
 ## Single AAA Dry-Cell
-## 4xAAA Dry-Cell
-## 3xAAA Dry-Cell
+## 4xAAA Dry-Cells
+## 3xAAA Dry-Cells
 ## Single 3.7V LiPo Cell
-## 2x 3.7V LiPo Cell
+## 2x 3.7V LiPo Cells
