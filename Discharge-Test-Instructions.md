@@ -7,6 +7,7 @@
 * Battery Tester
 * Load Resistors
 * Fully Charged Battery Pack
+* [Discharge Test Record Template](https://github.com/legokor/UPRA-EPS/wiki/Discharge-Test-Record-Template)
 
 ## Measurement Steps
 ### 1. Set the Load Current with resistors
@@ -53,7 +54,7 @@ The software will generate an .xml file with timestamp and voltage data. Use thi
 
 ## Documentation
 
-Use the Measurement Record Template for documentation.
+Use the [Discharge Test Record Template](https://github.com/legokor/UPRA-EPS/wiki/Discharge-Test-Record-Template) for documentation.
 
 
 
