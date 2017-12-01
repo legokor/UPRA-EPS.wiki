@@ -22,4 +22,4 @@ Discharge Time|
 
 |Characteristics diagram - Voltage to Time|
 
-<'link to raw log'>
+https://drive.google.com/open?id=1X5RrNi5qk2858zeY3Yql1-k-JKECtU4xMnYy7nfq-Jo
