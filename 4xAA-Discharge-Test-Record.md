@@ -11,15 +11,16 @@ Battery Type | Voltage (V) | Capacity (mAh) | Brand
 |Picture (optional)|
 
 ## Conditions
-Ambient Temperature|
--------------------|
-24 °C
+Ambient Temperature| Load Current|
+-------------------|-------------|
+24 °C | 138mA
 
 ## Characteristics
 Discharge Time|
 --------------|
 ~18 h 20 min|
 
-|Characteristics diagram - Voltage to Time|
+![Varta Discharge Diagram](https://github.com/legokor/UPRA-EPS/blob/master/Battery_Tester/battery_discharge/4xAA_varta.png)
 
-https://drive.google.com/open?id=1X5RrNi5qk2858zeY3Yql1-k-JKECtU4xMnYy7nfq-Jo
+[Test Results](https://github.com/legokor/UPRA-EPS/blob/master/Battery_Tester/battery_discharge/4xAA_varta.xlsx)
+([GoogleDrive](https://drive.google.com/open?id=1X5RrNi5qk2858zeY3Yql1-k-JKECtU4xMnYy7nfq-Jo))
