@@ -11,9 +11,9 @@ Battery Type | Voltage (V) | Capacity (mAh) | Brand
 |Picture (optional)|
 
 ## Conditions
-Ambient Temperature|
--------------------|
-<'temperature'>
+Ambient Temperature| Load Current |
+-------------------|--------------|
+<'temperature'> | <'load current'>
 
 ## Characteristics
 Discharge Time|
@@ -40,5 +40,6 @@ Discharge Time|
   * <'capacity'>: Capacity of the battery if available (mAh) (leave N/A if not provided)
   * <'brand of the battery'>: Brand of the battery, eg.: Duracell
   * <'temperature'>: Ambient temperature during test. Room temperature is 24°C
+  * <'load current'>: Constant load current
   * <'discharge time'>: Time of discharge
   * <'link to raw log'>: Upload .xml log to GitHub repo and add a link
