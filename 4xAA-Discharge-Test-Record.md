@@ -1,4 +1,4 @@
-# 4xAA Discharge Test Record
+# VARTA 4xAA Discharge Test Record
 Date|Tester
 -----|------
 2017.12.01.|Markos Péter
